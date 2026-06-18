@@ -5,6 +5,7 @@ let package = Package(
     name: "mlx-swift-dots-tts",
     platforms: [
         .macOS(.v15),
+        .iOS(.v17),
     ],
     products: [
         .library(name: "DotsTTS", targets: ["DotsTTS"]),
